@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080c1c">
+    <title>Neon Tetris | Arcade Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="game-container">
+
+    <header>
+        <h1>TETRIS</h1>
+        <p>NEON ARCADE EDITION</p>
+    </header>
+
+    <main class="game-layout">
+
+        <section class="game-board">
+            <canvas id="gameCanvas" width="300" height="600"></canvas>
+        </section>
+
+        <aside class="sidebar">
+
+            <div class="panel">
+                <h3>SCORE</h3>
+                <p id="score">0</p>
+            </div>
+
+            <div class="panel">
+                <h3>HIGH SCORE</h3>
+                <p id="highScore">0</p>
+            </div>
+
+            <div class="panel">
+                <h3>LEVEL</h3>
+                <p id="level">1</p>
+            </div>
+
+            <div class="panel">
+                <h3>LINES</h3>
+                <p id="lines">0</p>
+            </div>
+
+            <div class="panel preview-panel">
+                <h3>NEXT BLOCK</h3>
+                <canvas id="nextCanvas" width="120" height="100"></canvas>
+            </div>
+
+            <div class="panel preview-panel">
+                <h3>HOLD (SHIFT / C)</h3>
+                <canvas id="holdCanvas" width="120" height="100"></canvas>
+            </div>
+
+            <button id="startBtn">▶ START GAME</button>
+            <button id="pauseBtn">Ⅱ PAUSE</button>
+
+        </aside>
+
+    </main>
+
+
+    <p id="message">PRESS START GAME TO BEGIN!</p>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
